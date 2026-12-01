@@ -73,6 +73,16 @@ The project examines several dimensions of graduate outcomes:
 - Comparing low-wage employment across major categories.
 - Calculating low-wage employment percentages to understand the proportion of employed graduates represented in low-wage jobs.
 
+- ## Key Findings
+The analysis revealed several patterns in graduate employment and salary outcomes:
+- **Low-Wage Employment:** Arts had the highest proportion of employed graduates in low-wage jobs at 20.86%, followed by Humanities & Liberal Arts at 17.32% and Communications & Journalism at 15.00%.
+- **Part-Time Employment:** English Language and Literature had the highest part-time employment percentage among the selected top 10 majors, at 30%, followed by Psychology (29%) and Biology (26%).
+- **Salary Distribution:** Astronomy and Astrophysics had the widest salary spread, with an Interquartile Range (IQR) of $77,500, followed by Pharmacy at $70,000. This indicates greater variation in earnings within these majors.
+- **Full-Time Employment:** Business Management and Administration had the highest number of full-time employed graduates among the 10 majors analyzed, at 251,540, followed by Psychology at 233,205.
+- **Average Low-Wage Job Counts:** Communications & Journalism had the highest average number of low-wage jobs per major (12,398.75), followed by Business (9,752.92) and Arts (7,514.50). These figures identify categories for further investigation but do not represent the percentage of graduates in low-wage employment.
+
+Overall, the findings highlight differences in employment patterns and earning potential across college majors. They also identify areas where universities can investigate career pathways, strengthen employment support, and help students make informed academic and career decisions.
+
 ## Recommendations for Leadership
 Based on the findings, the analysis explores opportunities for universities to:
 - Strengthen career counseling and provide students with better information about employment prospects and earning potential across majors.
